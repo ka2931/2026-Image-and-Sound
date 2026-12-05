@@ -1,7 +1,7 @@
 BoroName,NTA2020,NTAName,towers,towers_with_violation,towers_critical,towers_phh,inspections,inspections_with_violation,pct_towers_with_violation,pct_inspections_with_violation,inspections_per_tower,rate_ok
 Bronx,BX0802,Kingsbridge-Marble Hill,2,2,2,2,7,5,100.0,71.42857142857143,3.5,False
 Bronx,BX0801,Kingsbridge Heights-Van Cortlandt Village,2,2,1,2,8,3,100.0,37.5,4.0,False
-Bronx,BX0501,University Heights (South)-Morris Heights,4,4,3,3,21,11,100.0,52.38095238095238,5.25,False
+Bronx,BX0501,University Heights (South)-Morris Heights,4,4,3,3,21,11,100.0,52.38095238095238,5.25,True
 Bronx,BX0601,West Farms,1,1,1,1,5,2,100.0,40.0,5.0,False
 Bronx,BX0403,Mount Eden-Claremont (West),2,2,2,1,9,4,100.0,44.44444444444444,4.5,False
 Bronx,BX0402,Highbridge,1,1,1,1,7,4,100.0,57.142857142857146,7.0,False
@@ -12,9 +12,9 @@ Bronx,BX1202,Eastchester-Edenwald-Baychester,2,2,2,0,8,2,100.0,25.0,4.0,False
 Bronx,BX0904,Parkchester,1,1,1,1,5,5,100.0,100.0,5.0,False
 Bronx,BX1002,Throgs Neck-Schuylerville,1,1,1,0,3,1,100.0,33.333333333333336,3.0,False
 Bronx,BX0702,Bedford Park,1,1,1,1,5,3,100.0,60.0,5.0,False
-Bronx,BX0602,Tremont,3,3,3,1,15,5,100.0,33.333333333333336,5.0,False
+Bronx,BX0602,Tremont,3,3,3,1,15,5,100.0,33.333333333333336,5.0,True
 Bronx,BX0901,Soundview-Bruckner-Bronx River,1,1,1,0,5,2,100.0,40.0,5.0,False
-Bronx,QN0151,Rikers Island,4,4,4,3,18,7,100.0,38.888888888888886,4.5,False
+Bronx,QN0151,Rikers Island,4,4,4,3,18,7,100.0,38.888888888888886,4.5,True
 Bronx,BX0401,Concourse-Concourse Village,19,16,14,9,89,30,84.21052631578948,33.70786516853933,4.684210526315789,True
 Bronx,BX0301,Morrisania,5,4,4,4,28,12,80.0,42.857142857142854,5.6,True
 Bronx,BX0202,Longwood,5,4,4,3,21,6,80.0,28.571428571428573,4.2,True
@@ -59,7 +59,7 @@ Bronx,BX1102,Morris Park,29,8,4,6,124,8,27.586206896551722,6.451612903225806,4.2
 Manhattan,MN0502,Midtown-Times Square,735,201,163,118,2105,275,27.346938775510203,13.064133016627078,2.8639455782312924,True
 Manhattan,MN0303,East Village,47,12,10,9,128,14,25.53191489361702,10.9375,2.723404255319149,True
 Manhattan,MN0901,Morningside Heights,36,9,4,6,103,10,25.0,9.70873786407767,2.861111111111111,True
-Bronx,BX0503,Fordham Heights,4,1,1,0,12,1,25.0,8.333333333333334,3.0,False
+Bronx,BX0503,Fordham Heights,4,1,1,0,12,1,25.0,8.333333333333334,3.0,True
 Manhattan,MN0203,West Village,81,20,19,4,226,28,24.691358024691358,12.389380530973451,2.7901234567901234,True
 Manhattan,MN0604,East Midtown-Turtle Bay,235,55,40,41,679,78,23.404255319148938,11.487481590574374,2.8893617021276596,True
 Manhattan,MN1202,Washington Heights (North),9,2,2,2,28,3,22.22222222222222,10.714285714285714,3.111111111111111,True
