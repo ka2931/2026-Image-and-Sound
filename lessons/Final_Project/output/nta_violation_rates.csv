@@ -1,89 +1,89 @@
-BoroName,NTA2020,NTAName,towers,towers_with_violation,towers_critical,towers_phh,inspections,inspections_with_violation,pct_towers_with_violation,pct_inspections_with_violation,inspections_per_tower,rate_ok
-Bronx,BX0802,Kingsbridge-Marble Hill,2,2,2,2,7,5,100.0,71.42857142857143,3.5,False
-Bronx,BX0801,Kingsbridge Heights-Van Cortlandt Village,2,2,1,2,8,3,100.0,37.5,4.0,False
-Bronx,BX0501,University Heights (South)-Morris Heights,4,4,3,3,21,11,100.0,52.38095238095238,5.25,True
-Bronx,BX0601,West Farms,1,1,1,1,5,2,100.0,40.0,5.0,False
-Bronx,BX0403,Mount Eden-Claremont (West),2,2,2,1,9,4,100.0,44.44444444444444,4.5,False
-Bronx,BX0402,Highbridge,1,1,1,1,7,4,100.0,57.142857142857146,7.0,False
-Bronx,BX1101,Pelham Parkway-Van Nest,1,1,1,0,5,1,100.0,20.0,5.0,False
-Bronx,BX1201,Williamsbridge-Olinville,1,1,0,1,2,1,100.0,50.0,2.0,False
-Bronx,BX1203,Wakefield-Woodlawn,2,2,2,0,12,2,100.0,16.666666666666668,6.0,False
-Bronx,BX1202,Eastchester-Edenwald-Baychester,2,2,2,0,8,2,100.0,25.0,4.0,False
-Bronx,BX0904,Parkchester,1,1,1,1,5,5,100.0,100.0,5.0,False
-Bronx,BX1002,Throgs Neck-Schuylerville,1,1,1,0,3,1,100.0,33.333333333333336,3.0,False
-Bronx,BX0702,Bedford Park,1,1,1,1,5,3,100.0,60.0,5.0,False
-Bronx,BX0602,Tremont,3,3,3,1,15,5,100.0,33.333333333333336,5.0,True
-Bronx,BX0901,Soundview-Bruckner-Bronx River,1,1,1,0,5,2,100.0,40.0,5.0,False
-Bronx,QN0151,Rikers Island,4,4,4,3,18,7,100.0,38.888888888888886,4.5,True
-Bronx,BX0401,Concourse-Concourse Village,19,16,14,9,89,30,84.21052631578948,33.70786516853933,4.684210526315789,True
-Bronx,BX0301,Morrisania,5,4,4,4,28,12,80.0,42.857142857142854,5.6,True
-Bronx,BX0202,Longwood,5,4,4,3,21,6,80.0,28.571428571428573,4.2,True
-Bronx,BX1004,Co-op City,7,5,5,3,29,5,71.42857142857143,17.24137931034483,4.142857142857143,True
-Bronx,BX0101,Mott Haven-Port Morris,24,17,15,10,116,29,70.83333333333333,25.0,4.833333333333333,True
-Manhattan,MN0703,Upper West Side-Manhattan Valley,20,14,13,8,74,24,70.0,32.432432432432435,3.7,True
-Bronx,BX0102,Melrose,8,5,5,3,37,12,62.5,32.432432432432435,4.625,True
-Manhattan,MN1101,East Harlem (South),30,18,17,10,113,27,60.0,23.893805309734514,3.7666666666666666,True
-Manhattan,MN0601,Stuyvesant Town-Peter Cooper Village,5,3,3,1,16,4,60.0,25.0,3.2,True
-Bronx,BX0502,Mount Hope,5,3,3,2,21,3,60.0,14.285714285714286,4.2,True
-Manhattan,MN1002,Harlem (North),24,14,14,5,82,22,58.333333333333336,26.829268292682926,3.4166666666666665,True
-Bronx,BX1001,Westchester Square,7,4,4,3,27,5,57.142857142857146,18.51851851851852,3.857142857142857,True
-Manhattan,MN0301,Chinatown-Two Bridges,27,15,13,8,84,23,55.55555555555556,27.38095238095238,3.111111111111111,True
-Manhattan,MN1102,East Harlem (North),32,17,16,10,107,29,53.125,27.102803738317757,3.34375,True
-Manhattan,MN0803,Upper East Side-Yorkville,97,50,48,28,346,75,51.54639175257732,21.67630057803468,3.5670103092783507,True
-Bronx,BX0303,Crotona Park East,2,1,1,1,8,2,50.0,25.0,4.0,False
-Manhattan,MN0903,Hamilton Heights-Sugar Hill,6,3,3,2,20,3,50.0,15.0,3.3333333333333335,True
-Bronx,BX1104,Allerton,2,1,1,1,10,1,50.0,10.0,5.0,False
-Manhattan,MN1001,Harlem (South),29,14,11,12,106,19,48.275862068965516,17.92452830188679,3.6551724137931036,True
-Bronx,BX0803,Riverdale-Spuyten Duyvil,25,12,11,7,100,15,48.0,15.0,4.0,True
-Bronx,BX0701,University Heights (North)-Fordham,9,4,4,2,37,7,44.44444444444444,18.91891891891892,4.111111111111111,True
-Bronx,BX0201,Hunts Point,14,6,5,6,70,12,42.857142857142854,17.142857142857142,5.0,True
-Manhattan,MN0302,Lower East Side,35,15,14,6,103,20,42.857142857142854,19.41747572815534,2.942857142857143,True
-Manhattan,MN1201,Washington Heights (South),32,13,13,9,102,15,40.625,14.705882352941176,3.1875,True
-Manhattan,MN0702,Upper West Side (Central),85,34,28,17,251,42,40.0,16.733067729083665,2.9529411764705884,True
-Manhattan,MN0501,Midtown South-Flatiron-Union Square,261,97,78,52,762,128,37.16475095785441,16.79790026246719,2.9195402298850577,True
-Manhattan,MN0401,Chelsea-Hudson Yards,246,90,84,50,731,130,36.58536585365854,17.783857729138166,2.9715447154471546,True
-Manhattan,MN0102,Tribeca-Civic Center,186,67,59,38,575,100,36.02150537634409,17.391304347826086,3.0913978494623655,True
-Manhattan,MN0701,Upper West Side-Lincoln Square,123,42,37,20,355,52,34.146341463414636,14.647887323943662,2.886178861788618,True
-Bronx,BX0703,Norwood,9,3,3,1,36,3,33.333333333333336,8.333333333333334,4.0,True
-Bronx,BX2791,Bronx Park,6,2,2,0,31,2,33.333333333333336,6.451612903225806,5.166666666666667,True
-Manhattan,MN0202,Greenwich Village,111,36,36,23,329,47,32.432432432432435,14.285714285714286,2.963963963963964,True
-Manhattan,MN0802,Upper East Side-Carnegie Hill,241,78,61,44,737,109,32.365145228215766,14.789687924016283,3.0580912863070537,True
-Manhattan,MN0602,Gramercy,68,22,20,13,197,30,32.35294117647059,15.228426395939087,2.8970588235294117,True
-Manhattan,MN0603,Murray Hill-Kips Bay,171,54,38,35,522,79,31.57894736842105,15.134099616858238,3.0526315789473686,True
-Bronx,BX1161,Hutchinson Metro Center,16,5,4,1,64,5,31.25,7.8125,4.0,True
-Manhattan,MN0101,Financial District-Battery Park City,284,88,75,55,823,122,30.985915492957748,14.823815309842042,2.897887323943662,True
-Manhattan,MN0201,SoHo-Little Italy-Hudson Square,153,46,36,34,440,64,30.065359477124183,14.545454545454545,2.8758169934640523,True
-Manhattan,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,192,57,50,27,566,69,29.6875,12.190812720848056,2.9479166666666665,True
-Manhattan,MN0402,Hell's Kitchen,131,38,33,18,367,51,29.00763358778626,13.896457765667575,2.801526717557252,True
-Bronx,BX1102,Morris Park,29,8,4,6,124,8,27.586206896551722,6.451612903225806,4.275862068965517,True
-Manhattan,MN0502,Midtown-Times Square,735,201,163,118,2105,275,27.346938775510203,13.064133016627078,2.8639455782312924,True
-Manhattan,MN0303,East Village,47,12,10,9,128,14,25.53191489361702,10.9375,2.723404255319149,True
-Manhattan,MN0901,Morningside Heights,36,9,4,6,103,10,25.0,9.70873786407767,2.861111111111111,True
-Bronx,BX0503,Fordham Heights,4,1,1,0,12,1,25.0,8.333333333333334,3.0,True
-Manhattan,MN0203,West Village,81,20,19,4,226,28,24.691358024691358,12.389380530973451,2.7901234567901234,True
-Manhattan,MN0604,East Midtown-Turtle Bay,235,55,40,41,679,78,23.404255319148938,11.487481590574374,2.8893617021276596,True
-Manhattan,MN1202,Washington Heights (North),9,2,2,2,28,3,22.22222222222222,10.714285714285714,3.111111111111111,True
-Bronx,BX0603,Belmont,15,3,3,3,59,5,20.0,8.474576271186441,3.933333333333333,True
-Manhattan,MN0902,Manhattanville-West Harlem,7,1,1,0,27,1,14.285714285714286,3.7037037037037037,3.857142857142857,True
-Bronx,BX0491,Yankee Stadium-Macombs Dam Park,1,0,0,0,4,0,0.0,0.0,4.0,False
-Manhattan,MN1191,Randall's Island,1,0,0,0,2,0,0.0,0.0,2.0,False
-Manhattan,MN1203,Inwood,1,0,0,0,2,0,0.0,0.0,2.0,False
-Manhattan,MN6491,Central Park,9,0,0,0,35,0,0.0,0.0,3.888888888888889,True
-Bronx,BX0291,North & South Brother Islands,0,0,0,0,0,0,,,,False
-Bronx,BX0302,Claremont Village-Claremont (East),0,0,0,0,0,0,,,,False
-Bronx,BX0391,Crotona Park,0,0,0,0,0,0,,,,False
-Bronx,BX0492,Claremont Park,0,0,0,0,0,0,,,,False
-Bronx,BX0902,Soundview-Clason Point,0,0,0,0,0,0,,,,False
-Bronx,BX0903,Castle Hill-Unionport,0,0,0,0,0,0,,,,False
-Bronx,BX0991,Soundview Park,0,0,0,0,0,0,,,,False
-Bronx,BX1003,Pelham Bay-Country Club-City Island,0,0,0,0,0,0,,,,False
-Bronx,BX1071,Hart Island,0,0,0,0,0,0,,,,False
-Bronx,BX1091,Ferry Point Park-St. Raymond Cemetery,0,0,0,0,0,0,,,,False
-Bronx,BX1103,Pelham Gardens,0,0,0,0,0,0,,,,False
-Bronx,BX1271,Woodlawn Cemetery,0,0,0,0,0,0,,,,False
-Bronx,BX2691,Van Cortlandt Park,0,0,0,0,0,0,,,,False
-Bronx,BX2891,Pelham Bay Park,0,0,0,0,0,0,,,,False
-Manhattan,MN0191,The Battery-Governors Island-Ellis Island-Liberty Island,0,0,0,0,0,0,,,,False
-Manhattan,MN0661,United Nations,0,0,0,0,0,0,,,,False
-Manhattan,MN1291,Highbridge Park,0,0,0,0,0,0,,,,False
-Manhattan,MN1292,Inwood Hill Park,0,0,0,0,0,0,,,,False
+BoroName,NTA2020,NTAName,towers,towers_with_violation,towers_critical,towers_phh,inspections,inspections_with_violation,rate_ok,pct_towers_with_violation,pct_inspections_with_violation,inspections_per_tower
+Bronx,BX0802,Kingsbridge-Marble Hill,2,2,2,2,7,5,False,100.0,71.42857142857143,3.5
+Bronx,BX0801,Kingsbridge Heights-Van Cortlandt Village,2,2,1,2,8,3,False,100.0,37.5,4.0
+Bronx,BX0501,University Heights (South)-Morris Heights,4,4,3,3,21,11,False,100.0,52.38095238095238,5.25
+Bronx,BX0601,West Farms,1,1,1,1,5,2,False,100.0,40.0,5.0
+Bronx,BX0403,Mount Eden-Claremont (West),2,2,2,1,9,4,False,100.0,44.44444444444444,4.5
+Bronx,BX0402,Highbridge,1,1,1,1,7,4,False,100.0,57.142857142857146,7.0
+Bronx,BX1101,Pelham Parkway-Van Nest,1,1,1,0,5,1,False,100.0,20.0,5.0
+Bronx,BX1201,Williamsbridge-Olinville,1,1,0,1,2,1,False,100.0,50.0,2.0
+Bronx,BX1203,Wakefield-Woodlawn,2,2,2,0,12,2,False,100.0,16.666666666666668,6.0
+Bronx,BX1202,Eastchester-Edenwald-Baychester,2,2,2,0,8,2,False,100.0,25.0,4.0
+Bronx,BX0904,Parkchester,1,1,1,1,5,5,False,100.0,100.0,5.0
+Bronx,BX1002,Throgs Neck-Schuylerville,1,1,1,0,3,1,False,100.0,33.333333333333336,3.0
+Bronx,BX0702,Bedford Park,1,1,1,1,5,3,False,100.0,60.0,5.0
+Bronx,BX0602,Tremont,3,3,3,1,15,5,False,100.0,33.333333333333336,5.0
+Bronx,BX0901,Soundview-Bruckner-Bronx River,1,1,1,0,5,2,False,100.0,40.0,5.0
+Bronx,QN0151,Rikers Island,4,4,4,3,18,7,False,100.0,38.888888888888886,4.5
+Bronx,BX0401,Concourse-Concourse Village,19,16,14,9,89,30,True,84.21052631578948,33.70786516853933,4.684210526315789
+Bronx,BX0301,Morrisania,5,4,4,4,28,12,True,80.0,42.857142857142854,5.6
+Bronx,BX0202,Longwood,5,4,4,3,21,6,True,80.0,28.571428571428573,4.2
+Bronx,BX1004,Co-op City,7,5,5,3,29,5,True,71.42857142857143,17.24137931034483,4.142857142857143
+Bronx,BX0101,Mott Haven-Port Morris,24,17,15,10,116,29,True,70.83333333333333,25.0,4.833333333333333
+Manhattan,MN0703,Upper West Side-Manhattan Valley,20,14,13,8,74,24,True,70.0,32.432432432432435,3.7
+Bronx,BX0102,Melrose,8,5,5,3,37,12,True,62.5,32.432432432432435,4.625
+Manhattan,MN1101,East Harlem (South),30,18,17,10,113,27,True,60.0,23.893805309734514,3.7666666666666666
+Manhattan,MN0601,Stuyvesant Town-Peter Cooper Village,5,3,3,1,16,4,True,60.0,25.0,3.2
+Bronx,BX0502,Mount Hope,5,3,3,2,21,3,True,60.0,14.285714285714286,4.2
+Manhattan,MN1002,Harlem (North),24,14,14,5,82,22,True,58.333333333333336,26.829268292682926,3.4166666666666665
+Bronx,BX1001,Westchester Square,7,4,4,3,27,5,True,57.142857142857146,18.51851851851852,3.857142857142857
+Manhattan,MN0301,Chinatown-Two Bridges,27,15,13,8,84,23,True,55.55555555555556,27.38095238095238,3.111111111111111
+Manhattan,MN1102,East Harlem (North),32,17,16,10,107,29,True,53.125,27.102803738317757,3.34375
+Manhattan,MN0803,Upper East Side-Yorkville,97,50,48,28,346,75,True,51.54639175257732,21.67630057803468,3.5670103092783507
+Bronx,BX0303,Crotona Park East,2,1,1,1,8,2,False,50.0,25.0,4.0
+Manhattan,MN0903,Hamilton Heights-Sugar Hill,6,3,3,2,20,3,True,50.0,15.0,3.3333333333333335
+Bronx,BX1104,Allerton,2,1,1,1,10,1,False,50.0,10.0,5.0
+Manhattan,MN1001,Harlem (South),29,14,11,12,106,19,True,48.275862068965516,17.92452830188679,3.6551724137931036
+Bronx,BX0803,Riverdale-Spuyten Duyvil,25,12,11,7,100,15,True,48.0,15.0,4.0
+Bronx,BX0701,University Heights (North)-Fordham,9,4,4,2,37,7,True,44.44444444444444,18.91891891891892,4.111111111111111
+Bronx,BX0201,Hunts Point,14,6,5,6,70,12,True,42.857142857142854,17.142857142857142,5.0
+Manhattan,MN0302,Lower East Side,35,15,14,6,103,20,True,42.857142857142854,19.41747572815534,2.942857142857143
+Manhattan,MN1201,Washington Heights (South),32,13,13,9,102,15,True,40.625,14.705882352941176,3.1875
+Manhattan,MN0702,Upper West Side (Central),85,34,28,17,251,42,True,40.0,16.733067729083665,2.9529411764705884
+Manhattan,MN0501,Midtown South-Flatiron-Union Square,261,97,78,52,762,128,True,37.16475095785441,16.79790026246719,2.9195402298850577
+Manhattan,MN0401,Chelsea-Hudson Yards,246,90,84,50,731,130,True,36.58536585365854,17.783857729138166,2.9715447154471546
+Manhattan,MN0102,Tribeca-Civic Center,186,67,59,38,575,100,True,36.02150537634409,17.391304347826086,3.0913978494623655
+Manhattan,MN0701,Upper West Side-Lincoln Square,123,42,37,20,355,52,True,34.146341463414636,14.647887323943662,2.886178861788618
+Bronx,BX0703,Norwood,9,3,3,1,36,3,True,33.333333333333336,8.333333333333334,4.0
+Bronx,BX2791,Bronx Park,6,2,2,0,31,2,True,33.333333333333336,6.451612903225806,5.166666666666667
+Manhattan,MN0202,Greenwich Village,111,36,36,23,329,47,True,32.432432432432435,14.285714285714286,2.963963963963964
+Manhattan,MN0802,Upper East Side-Carnegie Hill,241,78,61,44,737,109,True,32.365145228215766,14.789687924016283,3.0580912863070537
+Manhattan,MN0602,Gramercy,68,22,20,13,197,30,True,32.35294117647059,15.228426395939087,2.8970588235294117
+Manhattan,MN0603,Murray Hill-Kips Bay,171,54,38,35,522,79,True,31.57894736842105,15.134099616858238,3.0526315789473686
+Bronx,BX1161,Hutchinson Metro Center,16,5,4,1,64,5,True,31.25,7.8125,4.0
+Manhattan,MN0101,Financial District-Battery Park City,284,88,75,55,823,122,True,30.985915492957748,14.823815309842042,2.897887323943662
+Manhattan,MN0201,SoHo-Little Italy-Hudson Square,153,46,36,34,440,64,True,30.065359477124183,14.545454545454545,2.8758169934640523
+Manhattan,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,192,57,50,27,566,69,True,29.6875,12.190812720848056,2.9479166666666665
+Manhattan,MN0402,Hell's Kitchen,131,38,33,18,367,51,True,29.00763358778626,13.896457765667575,2.801526717557252
+Bronx,BX1102,Morris Park,29,8,4,6,124,8,True,27.586206896551722,6.451612903225806,4.275862068965517
+Manhattan,MN0502,Midtown-Times Square,735,201,163,118,2105,275,True,27.346938775510203,13.064133016627078,2.8639455782312924
+Manhattan,MN0303,East Village,47,12,10,9,128,14,True,25.53191489361702,10.9375,2.723404255319149
+Manhattan,MN0901,Morningside Heights,36,9,4,6,103,10,True,25.0,9.70873786407767,2.861111111111111
+Bronx,BX0503,Fordham Heights,4,1,1,0,12,1,False,25.0,8.333333333333334,3.0
+Manhattan,MN0203,West Village,81,20,19,4,226,28,True,24.691358024691358,12.389380530973451,2.7901234567901234
+Manhattan,MN0604,East Midtown-Turtle Bay,235,55,40,41,679,78,True,23.404255319148938,11.487481590574374,2.8893617021276596
+Manhattan,MN1202,Washington Heights (North),9,2,2,2,28,3,True,22.22222222222222,10.714285714285714,3.111111111111111
+Bronx,BX0603,Belmont,15,3,3,3,59,5,True,20.0,8.474576271186441,3.933333333333333
+Manhattan,MN0902,Manhattanville-West Harlem,7,1,1,0,27,1,True,14.285714285714286,3.7037037037037037,3.857142857142857
+Bronx,BX0491,Yankee Stadium-Macombs Dam Park,1,0,0,0,4,0,False,0.0,0.0,4.0
+Manhattan,MN1191,Randall's Island,1,0,0,0,2,0,False,0.0,0.0,2.0
+Manhattan,MN1203,Inwood,1,0,0,0,2,0,False,0.0,0.0,2.0
+Manhattan,MN6491,Central Park,9,0,0,0,35,0,True,0.0,0.0,3.888888888888889
+Bronx,BX0291,North & South Brother Islands,0,0,0,0,0,0,False,,,
+Bronx,BX0302,Claremont Village-Claremont (East),0,0,0,0,0,0,False,,,
+Bronx,BX0391,Crotona Park,0,0,0,0,0,0,False,,,
+Bronx,BX0492,Claremont Park,0,0,0,0,0,0,False,,,
+Bronx,BX0902,Soundview-Clason Point,0,0,0,0,0,0,False,,,
+Bronx,BX0903,Castle Hill-Unionport,0,0,0,0,0,0,False,,,
+Bronx,BX0991,Soundview Park,0,0,0,0,0,0,False,,,
+Bronx,BX1003,Pelham Bay-Country Club-City Island,0,0,0,0,0,0,False,,,
+Bronx,BX1071,Hart Island,0,0,0,0,0,0,False,,,
+Bronx,BX1091,Ferry Point Park-St. Raymond Cemetery,0,0,0,0,0,0,False,,,
+Bronx,BX1103,Pelham Gardens,0,0,0,0,0,0,False,,,
+Bronx,BX1271,Woodlawn Cemetery,0,0,0,0,0,0,False,,,
+Bronx,BX2691,Van Cortlandt Park,0,0,0,0,0,0,False,,,
+Bronx,BX2891,Pelham Bay Park,0,0,0,0,0,0,False,,,
+Manhattan,MN0191,The Battery-Governors Island-Ellis Island-Liberty Island,0,0,0,0,0,0,False,,,
+Manhattan,MN0661,United Nations,0,0,0,0,0,0,False,,,
+Manhattan,MN1291,Highbridge Park,0,0,0,0,0,0,False,,,
+Manhattan,MN1292,Inwood Hill Park,0,0,0,0,0,0,False,,,
